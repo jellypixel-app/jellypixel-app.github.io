@@ -15,14 +15,15 @@
     :root { --bg:#1C1A1D; --card:#272429; --ink:#F4EFEA; --sub:#A89E97; --soft:#35313A; --pill:#F4EFEA; --pill-ink:#1C1A1D; }
   }
   * { box-sizing:border-box; }
-  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.6 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; }
-  main { max-width:560px; margin:0 auto; padding:56px 20px 40px; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.6 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; word-break:keep-all; }
+  main { max-width:560px; margin:0 auto; padding:56px 16px 40px; }
   header { text-align:center; }
   header img { width:96px; height:96px; }
   h1 { font-size:30px; margin:10px 0 2px; letter-spacing:-0.02em; }
   .tagline { color:var(--sub); margin:0 0 32px; }
   .app { display:flex; gap:14px; align-items:center; background:var(--card); border-radius:20px; padding:14px; margin:12px 0; }
   .app img { width:64px; height:64px; border-radius:15px; flex:none; }
+  .app > div { min-width:0; flex:1; }
   .app h2 { font-size:18px; margin:0; }
   .app p { margin:2px 0 0; font-size:14px; color:var(--sub); }
   .links { margin-top:8px; display:flex; gap:6px; flex-wrap:wrap; }
