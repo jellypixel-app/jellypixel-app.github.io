@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Personal Clip Privacy Policy</title>
+<link rel="stylesheet" href="/assets/page.css">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+</head>
+<body>
+<main>
+<a class="brand" href="/"><img src="/logo.svg" alt="">JellyPixel</a>
+<nav><a href="/personal-clip/en/">← Personal Clip</a> · <a href="support.html">Support</a> · <a href="terms.html">Terms (Android)</a> · <a href="../privacy.html">한국어</a></nav>
+<h1>Personal Clip Privacy Policy</h1>
+<p class="meta">Effective: release date of iPhone version 1.2 (for the Android app, the release date of Android 1.0) · Operator: JellyPixel (젤리픽셀) · Revised: December 16, 2026 (operator name and contact)</p>
+
+<div class="note">
+  <p><strong>Summary</strong>: Personal Clip is a subscription app. There is no sign-up. <strong>If you agree to split classes with AI</strong>, the transcribed text of your class (never the video or audio) is sent through the operator's relay server to Anthropic (Claude) to split it into exercises. <strong>Only if you separately agree to training storage</strong>, the transcribed text and the segments you edited are kept on the operator's server for one year. Videos and audio never leave your device. What is different in the Android app is in <a href="#android">2. Android app</a>.</p>
+</div>
+
+<h2>1. Information we handle and why (iPhone)</h2>
+<table>
+  <tr><th>Class videos in your photo library</th><td>The video you pick is read to cut it into per-exercise clips. The original is never changed; the clips are saved in the app's storage. <strong>Not sent anywhere.</strong></td></tr>
+  <tr><th>Voice in the video</th><td>Used to transcribe the instructor's explanation. Apple speech recognition runs on your device in the class language you choose; the audio itself is <strong>not sent anywhere.</strong></td></tr>
+  <tr><th>Transcribed text (AI splitting, required consent)</th><td>Used to create the segments, names, order and tips for each exercise. It goes through the operator's relay server (Cloudflare) to Anthropic (Claude), together with the class language and the app language, and only the result comes back. If you don't agree, the app splits the class with an on-device method and sends nothing.</td></tr>
+  <tr><th>Training data (optional consent)</th><td>If you agree to training storage, for classes split with AI the app stores on the operator's server (Cloudflare D1): the transcribed text, the AI's segments, the segments you edited and saved (start and end times, names, body areas, order, tips) and the class language. It is used only to make segment splitting more accurate. You can use the app fully without agreeing.</td></tr>
+  <tr><th>Subscription information</th><td>Used to check your subscription and count AI uses. The app sends the original transaction ID of your Apple subscription to the relay server, which asks Apple for the subscription status. Payments are handled by Apple; the operator never receives payment details. Training data is linked only to an irreversible value (hash) of the transaction ID, never the ID itself.</td></tr>
+  <tr><th>Routines, body-area tags, settings</th><td>Routines and body-area tags you create and your app settings. Stored only on your device.</td></tr>
+</table>
+<p>We do not collect your name, email address, phone number, location or advertising identifier. There are no ads, analytics tools or tracking.</p>
+
+<h2 id="android">2. Android app</h2>
+<p>The Android app works on the same principles. Only the differences are listed here.</p>
+<table>
+  <tr><th>Class videos</th><td>Only the videos you pick in the Android photo picker are read. The app does not ask for photo or video permission. The original is never changed; the clips are saved in the app's storage. <strong>Not sent anywhere.</strong></td></tr>
+  <tr><th>Voice in the video</th><td>Transcribed with Android's on-device speech recognition. The audio itself is <strong>not sent anywhere.</strong> The first time you transcribe, your device may download the speech recognition language pack for the class language. The app does not use the microphone permission.</td></tr>
+  <tr><th>Transcribed text (AI splitting, required consent)</th><td>Same as on iPhone. The transcribed text, video length, body-area list, class language and app language go through the operator's relay server to Anthropic (Claude), and only the result comes back. If you don't agree, the app splits the class on your device and sends nothing.</td></tr>
+  <tr><th>Training data (optional consent)</th><td>Same as on iPhone. If you agree to training storage, for classes split with AI the app stores on the operator's server for <strong>one year</strong>: the transcribed text, video length and body-area list, the AI's segments, the segments you edited and saved (start and end times, names, body areas, order, tips) and the class language. Classes split only on your phone are not sent. It is used only to make segment splitting more accurate.</td></tr>
+  <tr><th>Subscription ID</th><td>A random number (UUID) the app creates the first time it runs. It is not a device ID or an advertising ID. The app attaches it to your Google Play purchase, and keeps using the same number when you reinstall or restore your purchase on a new phone. The server uses it to count your AI uses (trial uses and weekly uses, which refill every Monday 00:00 Korea time). Training data is linked only to a hash of it, never the number itself. You can see it in Settings &gt; "Copy subscription ID".</td></tr>
+  <tr><th>Subscription information</th><td>The app sends the purchase token of your Google Play subscription to the relay server, which asks Google Play for the subscription status (trial, paid, expired) and the subscription ID. The result (the subscription lookup record: status and subscription ID, and for a subscription started outside the app, the Google Play order number) is kept on the server, and after 10 minutes the server checks with Google Play again. See <a href="#retention">3. Retention and deletion</a> for how long it is kept. Google handles payment details; the operator never receives them.</td></tr>
+  <tr><th>Routines, body-area tags, settings</th><td>Stored only on your device.</td></tr>
+</table>
+<p>The Android app has no ads, analytics tools, crash-collection tools or tracking either.</p>
+
+<h2 id="retention">3. Retention and deletion</h2>
+<ul>
+  <li>Training data (optional consent) is deleted automatically <strong>one year</strong> after it was stored.</li>
+  <li>In Settings &gt; My Data (or "My Data" on the subscription screen), <strong>"Delete my training data"</strong> deletes your training data on the server and on the device right away (deleted server data also leaves the server's recovery copies within 30 days). This also works after your subscription has ended.</li>
+  <li>Text sent for AI splitting is not kept on the relay server unless you agreed to training storage. Anthropic may keep data received through its API for a limited time and handles it under its own terms and policies. It does not use the data to train models.</li>
+  <li><strong>AI use counts</strong> (trial uses and weekly uses per subscription) and the <strong>subscription lookup record</strong> (subscription status and subscription ID, and for a subscription started outside the app, the Google Play order number; Android) are needed to stop the free trial being used again and to check your subscription, so we <strong>keep them while you use the subscription</strong>. They are not deleted automatically when the subscription ends, and "Delete my training data" does not delete them. Ask by email at the <a href="support.html#contact">address on the Support page</a> and we will delete them. They are not linked to your name or contact details.</li>
+  <li>Clips and routines stay on your device and are deleted with the app. The original videos in your photo library are never deleted or changed by the app.</li>
+</ul>
+
+<p id="delete-by-email"><strong>When you can't delete in the app (Android)</strong>: in the cases below, the app can't find your old server data, so "Delete my training data" may not delete it. Email us at the <a href="support.html#contact">address on the Support page</a>. We will check, delete it and reply.</p>
+<ul>
+  <li>You reinstalled the app or changed phones after your subscription ended (an ended subscription can't be restored, so the old subscription ID can't be recovered). Send the subscription ID you copied on your old phone, or your Google Play order number (starts with GPA.). You can find the order number in your Google Play receipt email, or in the Play Store under Payments &amp; subscriptions &gt; Budget &amp; history.</li>
+  <li>A subscription started outside the app, such as with a Play Store promo code. Your server data is then linked to the Google Play order number instead of the subscription ID, so please send the order number.</li>
+</ul>
+
+<h2>4. Third parties and international transfer</h2>
+<table>
+  <tr><th>Anthropic PBC (United States)</th><td>AI segment splitting. Transcribed text, video length, body-area list, class language and app language. Sent each time a class is split with AI.</td></tr>
+  <tr><th>Cloudflare, Inc. (United States, data centers worldwide)</th><td>Relay server and training data storage. The information above and the original transaction ID (iPhone) or purchase token and subscription ID (Android). Training data is kept for one year.</td></tr>
+  <tr><th>Apple Inc. (iPhone)</th><td>Subscription payments and subscription status checks.</td></tr>
+  <tr><th>Google LLC (Android)</th><td>Google Play subscription payments and subscription status checks. The subscription ID is attached to the purchase and passed to Google Play.</td></tr>
+</table>
+<p>Anthropic and Cloudflare process only the work above on the operator's behalf. An instructor's explanation in a video may contain information such as the names of the instructor or other people. Please use class videos that show other people only within what they agreed to.</p>
+
+<h2>5. Permissions</h2>
+<p><strong>iPhone</strong></p>
+<ul>
+  <li><strong>Photos (required, full access)</strong>: needed to load class videos and cut clips from the original.</li>
+  <li><strong>Speech recognition (required)</strong>: needed to transcribe the explanation in the video on your device.</li>
+</ul>
+<p><strong>Android</strong></p>
+<ul>
+  <li><strong>Notifications (optional)</strong>: shows progress while a class is being processed.</li>
+  <li><strong>Internet</strong>: used for AI splitting, subscription checks, and saving and deleting training data.</li>
+  <li>The app does not ask for photo, video, microphone or location permission. It opens only the videos you pick in the photo picker.</li>
+</ul>
+<p>You can change permissions at any time in your device settings.</p>
+
+<h2>6. Your rights</h2>
+<p>You can turn off AI splitting and training storage at any time in Settings, and delete your training data yourself in the app. To request access or a stop to processing, contact us at the address below with the number copied from Settings &gt; "Copy subscription ID". If you can't delete in the app, see <a href="#delete-by-email">3. Retention and deletion</a>.</p>
+
+<h2>7. Security</h2>
+<p>All transfers are encrypted with HTTPS. The Anthropic API key is not in the app; it exists only on the relay server. Training data is stored linked only to a hash instead of the original transaction ID or subscription ID. Your subscription status comes only from values checked directly with Apple or Google, never from a value the app sends.</p>
+
+<h2>8. Children</h2>
+<p>Personal Clip is not directed at children and does not knowingly collect information from children.</p>
+
+<h2>9. Contact</h2>
+<p>JellyPixel privacy contact · <a href="mailto:jellypixel.app@gmail.com">jellypixel.app@gmail.com</a></p>
+
+<h2>10. Changes to this policy</h2>
+<p>When the app starts handling new information, we update this page first and list the change and its effective date here.</p>
+<ul>
+  <li>Android 1.0: added the Android app (Google Play subscriptions, subscription ID, email deletion requests when the app can't delete), and how long AI use counts and subscription lookup records are kept. The app is available in 9 languages and supports many class languages.</li>
+  <li>Version 1.2: the app is available in 9 languages. The class language and app language are sent with AI splitting, and the class language is stored with consented training data. English version of this policy published.</li>
+  <li>Version 1.1: subscriptions introduced. Added AI (Anthropic Claude) segment splitting and the relay server, optional training data storage (one year) and deletion.</li>
+  <li>November 10, 2026: app renamed to Personal Clip (퍼스널클립). Segment splitting moved on device; the feature that used an Anthropic API key and any transfer to Anthropic were removed.</li>
+  <li>November 6, 2026: first effective.</li>
+</ul>
+
+<footer>© 2026 JellyPixel</footer>
+</main>
+</body>
+</html>

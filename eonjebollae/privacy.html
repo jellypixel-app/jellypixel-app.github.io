@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>언제볼래 개인정보처리방침</title>
+<link rel="stylesheet" href="/assets/page.css">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+</head>
+<body>
+<main>
+<a class="brand" href="/"><img src="/logo.svg" alt="">젤리픽셀</a>
+<nav><a href="/">← 젤리픽셀</a> · <a href="support.html">지원</a></nav>
+<h1>언제볼래 개인정보처리방침</h1>
+<p class="meta">시행일: 2026년 12월 8일 · 운영자: 젤리픽셀 (JellyPixel) · 개정: 2026년 12월 16일 (운영자 표기·연락처 변경)</p>
+
+<div class="note">
+  <p><strong>요약</strong>: 언제볼래는 같은 공간 사람들과 비는 때를 찾으려고 <strong>일정의 시작·끝 시간</strong>만 서버에 올려요. 일정 이름은 기본으로 올라가지 않고, 이용자가 "제목 보이기"로 고른 캘린더만 올라가요. 계정을 삭제하면 서버의 내 정보가 지워져요.</p>
+</div>
+
+<h2>1. 처리하는 정보와 목적</h2>
+<table>
+  <tr><th>이메일 주소</th><td>로그인 코드를 보내고 계정을 구분하는 데 쓰여요.</td></tr>
+  <tr><th>이름</th><td>처음 들어올 때 입력한 이름. 같은 공간 사람들에게 보여요.</td></tr>
+  <tr><th>바쁜 시간</th><td>폰 캘린더 일정의 시작·끝 시간과 종일 여부(앞뒤 1년). 같은 공간 사람들과 모두 비는 때를 계산하는 데만 쓰여요. "포함 안 함"으로 고른 캘린더는 올라가지 않아요.</td></tr>
+  <tr><th>일정 이름</th><td>"제목 보이기"로 고른 캘린더의 일정 이름만. 같은 공간 사람들 화면에 보여요. 기본값은 "바쁨만"이라 올라가지 않아요.</td></tr>
+  <tr><th>공간과 약속</th><td>만든 공간 이름, 참여한 공간, 제안한 날짜, 좋아/다른 날 답, 확정된 약속, 약속 장소 후보.</td></tr>
+  <tr><th>캘린더 연결 상태</th><td>캘린더 권한 허용 여부와 마지막 반영 시각. "오래 반영 안 됨"을 보여 주는 데 쓰여요.</td></tr>
+  <tr><th>알림 토큰</th><td>제안·확정 알림을 보내려고 기기의 푸시 알림 토큰을 저장해요. 알림을 끄거나 로그아웃하면 지워져요.</td></tr>
+  <tr><th>링크로 초대받은 사람</th><td>링크에서 입력한 이름과 칠한 되는 때, 좋아/다른 날 답. 로그인 없이 링크 주소로만 구분해요.</td></tr>
+</table>
+<p>위치, 연락처, 광고 식별자는 수집하지 않아요. 광고, 분석 도구, 추적 기능도 없어요.</p>
+
+<h2>2. 보관 기간과 파기</h2>
+<ul>
+  <li>계정을 삭제할 때까지 보관해요. 앱의 <strong>설정 → 계정 삭제</strong>에서 언제든 지울 수 있어요.</li>
+  <li>계정을 삭제하면 이메일, 이름, 바쁜 시간, 답한 기록, 알림 토큰이 바로 지워져요. 혼자 있던 공간은 함께 지워지고, 다른 사람이 있는 공간에서는 나가요. 내가 제안했던 날짜는 "떠난 사람"의 제안으로 남아요.</li>
+  <li>공간에서 나가면 그 공간 사람들에게 내 바쁜 시간이 더 이상 보이지 않아요. 마지막 사람이 나가면 공간과 링크 손님 정보가 지워져요.</li>
+  <li>폰 캘린더에 넣은 약속은 이용자 기기에 있는 것이라 앱이 지우지 않아요.</li>
+</ul>
+
+<h2>3. 처리를 맡기는 곳</h2>
+<table>
+  <tr><th>받는 곳</th><th>맡기는 일</th></tr>
+  <tr><td>Supabase, Inc. (서버: AWS 서울 리전)</td><td>계정, 바쁜 시간, 공간·약속 저장</td></tr>
+  <tr><td>Google LLC (Gmail)</td><td>로그인 코드 메일 발송</td></tr>
+  <tr><td>Google LLC (Firebase Cloud Messaging), Apple Inc. (APNs)</td><td>푸시 알림 전달</td></tr>
+  <tr><td>Vercel Inc.</td><td>링크로 초대받은 사람이 여는 웹 페이지 제공</td></tr>
+</table>
+<p>각 회사가 정보를 다루는 방식은 그 회사의 방침을 따라요: <a href="https://supabase.com/privacy">Supabase</a>, <a href="https://policies.google.com/privacy">Google</a>, <a href="https://www.apple.com/kr/legal/privacy/">Apple</a>, <a href="https://vercel.com/legal/privacy-policy">Vercel</a>. 이 밖에 다른 곳에 정보를 제공하지 않아요.</p>
+
+<h2>4. 접근 권한</h2>
+<ul>
+  <li><strong>캘린더 (필수)</strong>: 바쁜 시간을 읽고, 확정된 약속을 폰 캘린더에 넣어요.</li>
+  <li><strong>알림 (선택)</strong>: 제안이 오거나 약속이 확정되면 알려 줘요. 허용하지 않아도 앱을 열면 볼 수 있어요.</li>
+</ul>
+
+<h2>5. 이용자의 권리</h2>
+<p>앱에서 내 공간과 약속을 확인하고, 캘린더별 공개 범위를 바꾸고, 공간에서 나가거나 계정을 삭제할 수 있어요. 그 밖의 열람·정정·삭제 요청은 아래 연락처로 보내 주세요.</p>
+
+<h2>6. 안전성 확보 조치</h2>
+<p>모든 통신은 암호화된 연결(HTTPS)로 해요. 서버에서는 같은 공간 사람만 서로의 바쁜 시간을 볼 수 있도록 행 단위 접근 제어를 써요. 링크 주소는 사람마다 다른 추측하기 어려운 값이에요.</p>
+
+<h2>7. 만 14세 미만 아동</h2>
+<p>언제볼래는 아동을 대상으로 하지 않으며, 아동의 정보를 따로 수집하지 않아요.</p>
+
+<h2>8. 개인정보 보호책임자</h2>
+<p>젤리픽셀 개인정보 담당 · <a href="mailto:jellypixel.app@gmail.com">jellypixel.app@gmail.com</a></p>
+
+<h2>9. 방침의 변경</h2>
+<p>앱이 새로운 정보를 다루게 되면 이 페이지를 먼저 고치고, 바뀐 내용과 시행일을 여기에 적을게요.</p>
+<ul>
+  <li>2026년 12월 8일: 처음 시행.</li>
+</ul>
+
+<footer>© 2026 젤리픽셀</footer>
+</main>
+</body>
+</html>
