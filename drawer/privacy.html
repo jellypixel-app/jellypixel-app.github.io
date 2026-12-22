@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Drawer 개인정보처리방침</title>
+<link rel="stylesheet" href="/assets/page.css">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+</head>
+<body>
+<main>
+<a class="brand" href="/"><img src="/logo.svg" alt="">젤리픽셀</a>
+<nav><a href="/">← 젤리픽셀</a> · <a href="support.html">지원</a></nav>
+<h1>Drawer 개인정보처리방침</h1>
+<p class="meta">시행일: 2026년 12월 23일 · 운영자: 젤리픽셀 (JellyPixel)</p>
+
+<div class="note">
+  <p><strong>요약</strong>: Drawer는 두 사람이 초대 코드로 연결하는 1:1 메신저예요. 회원가입 없이 익명 계정으로 시작해서 이메일, 전화번호, 연락처, 위치는 받지 않아요. 메시지와 사진은 대화 상대와 나누려고 서버에 저장되고, 계정을 삭제하면 지워져요. 광고와 추적 도구는 없어요.</p>
+</div>
+
+<h2>1. 처리하는 정보와 목적</h2>
+<table>
+  <tr><th>익명 계정 식별자</th><td>앱을 처음 열면 만들어지는 임의의 값(Firebase 익명 인증). 이름·이메일과 연결되지 않고, 내 대화방을 구분하는 데 쓰여요.</td></tr>
+  <tr><th>메시지와 사진</th><td>대화 상대와 주고받는 글, 답장, 하트 반응, 보낸 사진. 대화 상대에게 전달하려고 서버에 저장돼요. 읽음·입력 중 상태도 함께 처리돼요.</td></tr>
+  <tr><th>표시 이름과 프로필 사진</th><td>이용자가 직접 입력하거나 고른 경우에만. 알림과 통화 화면에 보여 줄 이름과 사진이에요.</td></tr>
+  <tr><th>대화방 정보</th><td>초대 코드(6자리)와 두 사람이 연결된 상태. 코드는 연결이 끝나면 더 쓰이지 않아요.</td></tr>
+  <tr><th>알림 토큰</th><td>메시지와 전화 알림을 보내려고 기기의 푸시 토큰(FCM/APNs)과 기기 종류(iOS/Android)를 저장해요. 대화방에서 나가거나 계정을 삭제하면 지워져요.</td></tr>
+  <tr><th>음성 통화</th><td>통화는 두 기기가 직접 연결되는 방식(WebRTC)이고 통화 내용은 저장하지 않아요. 직접 연결이 안 될 때는 중계 서버(TURN)를 거치며, 이를 위해 단기 인증 정보를 받아 와요.</td></tr>
+  <tr><th>신고</th><td>이용자가 신고하기를 누르면 대화방 번호와 신고 사유를 운영자에게 보내요. 대화 내용은 함께 보내지 않아요.</td></tr>
+</table>
+<p>이용자의 이름·이메일·전화번호, 주소록, 위치, 광고 식별자는 수집하지 않아요. 광고, 분석 도구, 추적 기능도 없어요. 앱 잠금(PIN, 얼굴·지문 인증)은 기기 안에서만 처리되고 서버로 보내지 않아요.</p>
+
+<h2>2. 보관 기간과 파기</h2>
+<ul>
+  <li>계정을 삭제하거나 대화방에서 나갈 때까지 보관해요. 앱의 <strong>설정 → 계정 삭제</strong>에서 언제든 지울 수 있어요.</li>
+  <li>계정을 삭제하면 내가 보낸 메시지와 사진, 표시 이름과 프로필 사진, 알림 토큰, 익명 계정이 지워지고 대화방은 닫혀요.</li>
+  <li>신고 기록(대화방 번호, 사유)은 서비스 안전을 위해 계정을 삭제해도 보관할 수 있어요.</li>
+  <li>앱을 지우기만 하면 서버의 정보는 남아요. 기기를 바꾸면 익명 계정을 옮길 수 없으니, 정보를 지우려면 앱에서 계정 삭제를 먼저 해 주세요.</li>
+</ul>
+
+<h2>3. 처리를 맡기는 곳</h2>
+<table>
+  <tr><th>받는 곳</th><th>맡기는 일</th></tr>
+  <tr><td>Google LLC (Firebase 인증·Cloud Firestore, 서버: 서울 리전)</td><td>익명 계정, 메시지·사진·대화방 저장</td></tr>
+  <tr><td>Google LLC (Firebase Cloud Messaging), Apple Inc. (APNs)</td><td>푸시·전화 알림 전달</td></tr>
+  <tr><td>Cloudflare, Inc.</td><td>알림 전송과 통화 중계용 인증 정보 발급을 맡는 중계 서버 운영. 메시지 내용은 알림 문구 전달에 필요한 범위에서만 거쳐 가요.</td></tr>
+  <tr><td>Google LLC (STUN 서버)</td><td>통화 연결 경로를 찾을 때 기기의 네트워크 주소가 전달돼요.</td></tr>
+</table>
+<p>각 회사가 정보를 다루는 방식은 그 회사의 방침을 따라요: <a href="https://policies.google.com/privacy">Google</a>, <a href="https://www.apple.com/kr/legal/privacy/">Apple</a>, <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>. 이 밖에 다른 곳에 정보를 제공하지 않아요. 서버는 대한민국 밖에 있는 곳도 있어요(Cloudflare, Google STUN).</p>
+
+<h2>4. 접근 권한</h2>
+<ul>
+  <li><strong>알림 (선택)</strong>: 새 메시지와 전화가 오면 알려 줘요.</li>
+  <li><strong>마이크 (통화할 때)</strong>: 음성 통화에 써요. 통화를 시작하거나 받을 때 허용을 물어요.</li>
+  <li><strong>사진 (선택)</strong>: 대화에 사진을 보내거나 프로필 사진을 고를 때, 고른 사진만 가져와요.</li>
+  <li><strong>얼굴·지문 인증 (선택)</strong>: 앱을 열 때 잠금을 풀려고 써요. 생체 정보는 기기 밖으로 나가지 않아요.</li>
+</ul>
+
+<h2>5. 이용자의 권리</h2>
+<p>앱에서 내 대화를 볼 수 있고, 대화방에서 나가거나 계정을 삭제할 수 있어요. 앱을 쓸 수 없는 상황에서 삭제를 요청하려면 아래 연락처로 대화방 초대 코드나 앱 화면 정보를 알려 주세요. 본인 확인 후 처리해요.</p>
+
+<h2>6. 안전성 확보 조치</h2>
+<p>모든 통신은 암호화된 연결(HTTPS, 통화는 WebRTC 암호화)로 해요. 서버에서는 대화방에 속한 두 사람만 그 대화방의 메시지를 읽고 쓸 수 있도록 접근 규칙을 두고 있어요.</p>
+
+<h2>7. 만 14세 미만 아동</h2>
+<p>Drawer는 만 14세 이상만 쓸 수 있어요. 만 14세 미만 아동의 정보는 일부러 수집하지 않아요.</p>
+
+<h2>8. 개인정보 보호책임자</h2>
+<p>젤리픽셀 개인정보 담당 · <a href="mailto:jellypixel.app@gmail.com">jellypixel.app@gmail.com</a></p>
+
+<h2>9. 방침의 변경</h2>
+<p>앱이 새로운 정보를 다루게 되면 이 페이지를 먼저 고치고, 바뀐 내용과 시행일을 여기에 적을게요.</p>
+<ul>
+  <li>2026년 12월 23일: 처음 시행.</li>
+</ul>
+
+<footer>© 2026 젤리픽셀</footer>
+</main>
+</body>
+</html>
